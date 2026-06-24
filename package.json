@@ -43,7 +43,7 @@
     "discord.js": "^14.25.1",
     "dotenv": "^17.2.3",
     "express": "^5.2.1",
-    "express-rate-limit": "^8.2.1",
+    "express-rate-limit": "^8.5.1",
     "googleapis": "^171.0.0",
     "ical.js": "^2.2.1",
     "lru-cache": "^11.2.5",
